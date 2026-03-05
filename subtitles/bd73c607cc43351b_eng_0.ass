@@ -1,0 +1,304 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:01.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:04.25,0:00:06.72,Default,,0,0,0,,[chuckles]\NAlright.
+Dialogue: 0,0:00:06.71,0:00:09.48,Default,,0,0,0,,Let's see if my new tweaks\Nto Megas are working.
+Dialogue: 0,0:00:09.48,0:00:11.71,Default,,0,0,0,,Knock it out of the park, Coop.
+Dialogue: 0,0:00:14.75,0:00:16.62,Default,,0,0,0,,Batter up!
+Dialogue: 0,0:00:19.25,0:00:22.08,Default,,0,0,0,,And it's out of here.
+Dialogue: 0,0:00:22.08,0:00:23.58,Default,,0,0,0,,[thud]
+Dialogue: 0,0:00:23.58,0:00:25.21,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:00:27.41,0:00:28.78,Default,,0,0,0,,What's next?
+Dialogue: 0,0:00:31.58,0:00:35.91,Default,,0,0,0,,Over the top, Coop,\Nover the top.
+Dialogue: 0,0:00:35.91,0:00:38.14,Default,,0,0,0,,That all you got?
+Dialogue: 0,0:00:38.15,0:00:40.28,Default,,0,0,0,,Oh, it ain't over yet.
+Dialogue: 0,0:00:45.98,0:00:47.48,Default,,0,0,0,,More weight.
+Dialogue: 0,0:00:47.48,0:00:50.85,Default,,0,0,0,,I don't know, Coop.\NYou're already at 50 tons.
+Dialogue: 0,0:00:50.85,0:00:53.58,Default,,0,0,0,,Come on, man.\NMegas can take it.
+Dialogue: 0,0:00:58.98,0:01:00.91,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:01:00.91,0:01:04.41,Default,,0,0,0,,Yeah!\NEverything is working great.
+Dialogue: 0,0:01:04.41,0:01:06.34,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:01:19.08,0:01:21.61,Default,,0,0,0,,Dude, I told you\NMegas couldn't take it.
+Dialogue: 0,0:01:24.48,0:01:26.48,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:01:35.71,0:01:38.41,Default,,0,0,0,,♪ Living here in Jersey ♪
+Dialogue: 0,0:01:38.41,0:01:41.61,Default,,0,0,0,,♪ Fighting villains\Nfrom afar ♪
+Dialogue: 0,0:01:41.61,0:01:47.84,Default,,0,0,0,,♪ You got to find first gear\Nin your giant robot car ♪
+Dialogue: 0,0:01:47.85,0:01:51.18,Default,,0,0,0,,♪ You dig giant robots ♪
+Dialogue: 0,0:01:51.18,0:01:54.18,Default,,0,0,0,,♪ I dig giant robots ♪
+Dialogue: 0,0:01:54.18,0:01:57.11,Default,,0,0,0,,♪ We dig giant robots ♪
+Dialogue: 0,0:01:57.11,0:02:00.71,Default,,0,0,0,,♪ Chicks dig giant robots ♪♪
+Dialogue: 0,0:02:02.95,0:02:04.65,Default,,0,0,0,,{\i1}Nice!{\i0}
+Dialogue: 0,0:02:13.48,0:02:16.61,Default,,0,0,0,,You broke the photonic\Nstabilizer?
+Dialogue: 0,0:02:16.61,0:02:20.41,Default,,0,0,0,,Uh, no. I just.. The what?
+Dialogue: 0,0:02:20.41,0:02:24.14,Default,,0,0,0,,Coop, without a photonic\Nstabilizer Megas will explode
+Dialogue: 0,0:02:24.15,0:02:27.18,Default,,0,0,0,,'destroying anything within\Na hundred-mile radius.'
+Dialogue: 0,0:02:36.58,0:02:38.35,Default,,0,0,0,,That's horrible.
+Dialogue: 0,0:02:39.41,0:02:41.58,Default,,0,0,0,,Okay, no sweat.\NI'll just fix it.
+Dialogue: 0,0:02:41.58,0:02:45.18,Default,,0,0,0,,You can't fix it.\NIt needs to be replaced.
+Dialogue: 0,0:02:45.18,0:02:47.55,Default,,0,0,0,,And how am I supposed\Nto replace a core stabilizer
+Dialogue: 0,0:02:47.55,0:02:48.42,Default,,0,0,0,,from the future?
+Dialogue: 0,0:02:48.41,0:02:50.98,Default,,0,0,0,,Wouldn't the squids have one?
+Dialogue: 0,0:02:50.98,0:02:52.28,Default,,0,0,0,,They're from the future, too.
+Dialogue: 0,0:02:52.28,0:02:55.18,Default,,0,0,0,,They might, but trying\Nto steal from the glorft
+Dialogue: 0,0:02:55.18,0:02:56.65,Default,,0,0,0,,would be a bad move.
+Dialogue: 0,0:02:56.65,0:02:59.35,Default,,0,0,0,,Hey, Coop, what about that place\Nwe found a few weeks back?
+Dialogue: 0,0:03:01.55,0:03:03.35,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:03:13.71,0:03:15.84,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:03:15.85,0:03:17.52,Default,,0,0,0,,Those little guys rocked.
+Dialogue: 0,0:03:17.51,0:03:20.04,Default,,0,0,0,,Not that place.\NThe junk planet.
+Dialogue: 0,0:03:20.05,0:03:22.72,Default,,0,0,0,,- Oh, yeah.\N- Junk planet?
+Dialogue: 0,0:03:22.71,0:03:25.58,Default,,0,0,0,,A planet, of junk?
+Dialogue: 0,0:03:25.58,0:03:28.28,Default,,0,0,0,,You guys found a junk planet,\Nand you didn't tell me about it?
+Dialogue: 0,0:03:28.28,0:03:30.58,Default,,0,0,0,,- Or me?\N- Why would we tell you?
+Dialogue: 0,0:03:30.58,0:03:32.11,Default,,0,0,0,,It's junk.
+Dialogue: 0,0:03:32.11,0:03:34.94,Default,,0,0,0,,An intergalactic junk yard\Nmight have stabilizers
+Dialogue: 0,0:03:34.95,0:03:36.95,Default,,0,0,0,,we can modify to work for Megas.
+Dialogue: 0,0:03:36.95,0:03:39.42,Default,,0,0,0,,Okay, then. Road trip!
+Dialogue: 0,0:03:39.41,0:03:43.04,Default,,0,0,0,,We got to get some jerky, some\Ncheez doodles, some snack packs.
+Dialogue: 0,0:03:43.05,0:03:45.52,Default,,0,0,0,,Hey, you'll need\Na seasoned junk hound
+Dialogue: 0,0:03:45.51,0:03:49.58,Default,,0,0,0,,to help you find your\Nphotographic stampolator.
+Dialogue: 0,0:03:49.58,0:03:51.45,Default,,0,0,0,,Photonic stabilizer?
+Dialogue: 0,0:03:51.45,0:03:55.22,Default,,0,0,0,,Uh, yeah, that, too.\NI'm all about those things.
+Dialogue: 0,0:03:55.21,0:03:58.38,Default,,0,0,0,,Hey, maybe I could even find\Na giant robot of my own.
+Dialogue: 0,0:04:01.18,0:04:03.18,Default,,0,0,0,,[dog barking]
+Dialogue: 0,0:04:07.58,0:04:09.41,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:04:10.58,0:04:12.45,Default,,0,0,0,,[blows kiss]
+Dialogue: 0,0:04:12.45,0:04:14.45,Default,,0,0,0,,[child wailing]
+Dialogue: 0,0:04:15.61,0:04:16.98,Default,,0,0,0,,Mom!
+Dialogue: 0,0:04:16.98,0:04:18.55,Default,,0,0,0,,[crying]
+Dialogue: 0,0:04:21.71,0:04:23.28,Default,,0,0,0,,[blows kiss]
+Dialogue: 0,0:04:31.38,0:04:33.15,Default,,0,0,0,,[blows kiss]
+Dialogue: 0,0:04:35.75,0:04:38.35,Default,,0,0,0,,Think I'll name her...Darlene.
+Dialogue: 0,0:04:44.61,0:04:47.08,Default,,0,0,0,,Can I sit in the front?\NJust this once?
+Dialogue: 0,0:04:47.08,0:04:49.18,Default,,0,0,0,,Shotgun. I called it.
+Dialogue: 0,0:04:49.18,0:04:52.35,Default,,0,0,0,,Hey, he called it.
+Dialogue: 0,0:04:52.35,0:04:55.35,Default,,0,0,0,,Looks like it's you\Nand me in the back, Red.
+Dialogue: 0,0:04:58.55,0:05:00.65,Default,,0,0,0,,[revving]
+Dialogue: 0,0:05:01.15,0:05:03.15,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:05:27.48,0:05:29.31,Default,,0,0,0,,Looks like a stable environment.
+Dialogue: 0,0:05:29.31,0:05:33.01,Default,,0,0,0,,'Let me see if the atmosphere\Nis breathable.'
+Dialogue: 0,0:05:33.01,0:05:35.14,Default,,0,0,0,,Seems okay to me.
+Dialogue: 0,0:05:37.91,0:05:39.41,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:05:39.41,0:05:41.78,Default,,0,0,0,,Oh, man. Why can't we\Never be attacked
+Dialogue: 0,0:05:41.78,0:05:45.35,Default,,0,0,0,,by a giant hot chick? It's\Nalways some slobbery monster.
+Dialogue: 0,0:05:45.35,0:05:47.02,Default,,0,0,0,,Please, I can handle this.
+Dialogue: 0,0:05:47.01,0:05:50.08,Default,,0,0,0,,No! We'll overheat\Nthe core if we fight.
+Dialogue: 0,0:06:02.08,0:06:04.85,Default,,0,0,0,,Coop! Stop!\NWe're overheating!
+Dialogue: 0,0:06:04.85,0:06:06.88,Default,,0,0,0,,Relax. I took care of it.
+Dialogue: 0,0:06:06.88,0:06:10.08,Default,,0,0,0,,'See?\NNow we can take our time..'
+Dialogue: 0,0:06:12.65,0:06:14.55,Default,,0,0,0,,[whistle]
+Dialogue: 0,0:06:15.58,0:06:18.31,Default,,0,0,0,,Hope Fred didn't\Nscare you too bad.
+Dialogue: 0,0:06:18.31,0:06:21.44,Default,,0,0,0,,[chuckles]\NHe gets a little\Ncarried away sometimes
+Dialogue: 0,0:06:21.45,0:06:25.15,Default,,0,0,0,,but he's really a sweetheart.
+Dialogue: 0,0:06:25.15,0:06:29.22,Default,,0,0,0,,Uh, yeah. He sure looks it.
+Dialogue: 0,0:06:29.21,0:06:34.11,Default,,0,0,0,,Name's Varsin, but most that\Nknow me just call me...Varsin.
+Dialogue: 0,0:06:34.11,0:06:36.11,Default,,0,0,0,,Hey, that's a,\Nthat's a nice robot.
+Dialogue: 0,0:06:36.11,0:06:40.74,Default,,0,0,0,,[chuckles]\NI bet I could make something\Nreal useful out of that.
+Dialogue: 0,0:06:40.75,0:06:41.95,Default,,0,0,0,,You looking to sell it?
+Dialogue: 0,0:06:41.95,0:06:43.98,Default,,0,0,0,,Actually, we're looking for\Nsomething
+Dialogue: 0,0:06:43.98,0:06:45.78,Default,,0,0,0,,in a photonic stabilizer.
+Dialogue: 0,0:06:45.78,0:06:47.75,Default,,0,0,0,,Would you have anything\Nlike that?
+Dialogue: 0,0:06:47.75,0:06:49.95,Default,,0,0,0,,Probably. Come on.
+Dialogue: 0,0:06:49.95,0:06:52.12,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:07:04.11,0:07:07.44,Default,,0,0,0,,Hey, Goat, this guy is even\Ncreepier than you.
+Dialogue: 0,0:07:07.45,0:07:09.32,Default,,0,0,0,,No kidding.
+Dialogue: 0,0:07:09.31,0:07:11.41,Default,,0,0,0,,'Hey, wait a minute.'
+Dialogue: 0,0:07:12.75,0:07:16.95,Default,,0,0,0,,[machinery clanking]
+Dialogue: 0,0:07:16.95,0:07:19.08,Default,,0,0,0,,Oh, yeah, I got life forms
+Dialogue: 0,0:07:19.08,0:07:21.11,Default,,0,0,0,,'coming in from\Nall over the universe.'
+Dialogue: 0,0:07:21.95,0:07:24.42,Default,,0,0,0,,Pretty big salvage operation.
+Dialogue: 0,0:07:25.95,0:07:27.65,Default,,0,0,0,,[buzzer]
+Dialogue: 0,0:07:32.98,0:07:34.75,Default,,0,0,0,,[buzzer]
+Dialogue: 0,0:07:38.78,0:07:41.31,Default,,0,0,0,,Do you know if anything here\Nis from the future?
+Dialogue: 0,0:07:41.31,0:07:43.54,Default,,0,0,0,,Say, a thousand years or so?
+Dialogue: 0,0:07:43.55,0:07:45.48,Default,,0,0,0,,Heck, I've probably got\Nwhat you want
+Dialogue: 0,0:07:45.48,0:07:47.58,Default,,0,0,0,,but I don't know nothing\Nabout where it's from
+Dialogue: 0,0:07:47.58,0:07:51.25,Default,,0,0,0,,or when it's from or even where\Nit is, for that matter.
+Dialogue: 0,0:07:51.25,0:07:54.82,Default,,0,0,0,,So you're going to have to get\Nyour hands dirty and, uh, he he
+Dialogue: 0,0:07:54.81,0:07:56.08,Default,,0,0,0,,look around.
+Dialogue: 0,0:07:56.08,0:07:58.11,Default,,0,0,0,,This is going to take forever.
+Dialogue: 0,0:07:58.11,0:07:59.61,Default,,0,0,0,,I think we should split up.
+Dialogue: 0,0:07:59.61,0:08:01.94,Default,,0,0,0,,We can cover\Nmore ground that way.
+Dialogue: 0,0:08:01.95,0:08:04.92,Default,,0,0,0,,Great.\NWhich way do we go, Red?
+Dialogue: 0,0:08:04.91,0:08:07.18,Default,,0,0,0,,Ow! Ow! Ooh!
+Dialogue: 0,0:08:07.18,0:08:09.25,Default,,0,0,0,,You are going with Jamie.
+Dialogue: 0,0:08:09.25,0:08:11.62,Default,,0,0,0,,Oh, man! Why can't I ride\Nin the big robot
+Dialogue: 0,0:08:11.61,0:08:12.88,Default,,0,0,0,,where it's safe?
+Dialogue: 0,0:08:12.88,0:08:16.41,Default,,0,0,0,,You mean the big robot\Nthat's about to go nuclear?
+Dialogue: 0,0:08:16.41,0:08:18.21,Default,,0,0,0,,Come on, Goat.\NLet's get cracking.
+Dialogue: 0,0:08:18.21,0:08:20.71,Default,,0,0,0,,Hope we don't run into\Nno giant tapeworms.
+Dialogue: 0,0:08:20.71,0:08:24.08,Default,,0,0,0,,You'll be alright.\NI'll put Fred back on his leash.
+Dialogue: 0,0:08:24.08,0:08:27.95,Default,,0,0,0,,Just watch your step.\NThe terrain is...kind of tricky.
+Dialogue: 0,0:08:27.95,0:08:30.15,Default,,0,0,0,,Right on. Let's get to it.
+Dialogue: 0,0:08:33.31,0:08:36.71,Default,,0,0,0,,Hmm, let's see what we got here.
+Dialogue: 0,0:08:40.08,0:08:43.41,Default,,0,0,0,,At last, a time drive.
+Dialogue: 0,0:08:43.41,0:08:46.88,Default,,0,0,0,,I can finally finish\Nmy greatest creation.
+Dialogue: 0,0:08:46.88,0:08:48.61,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:08:50.61,0:08:53.41,Default,,0,0,0,,Did you notice\Nthat guy Varsin's eyes?
+Dialogue: 0,0:08:53.41,0:08:56.71,Default,,0,0,0,,They look off in two\Ndifferent directions. Creepy.
+Dialogue: 0,0:08:56.71,0:09:00.01,Default,,0,0,0,,- Coop, keep looking.\N- You sure you can find it?
+Dialogue: 0,0:09:00.01,0:09:02.74,Default,,0,0,0,,Photonic energy leaves\Na residual signature
+Dialogue: 0,0:09:02.75,0:09:04.35,Default,,0,0,0,,'that lasts millennia.'
+Dialogue: 0,0:09:04.35,0:09:07.28,Default,,0,0,0,,'If there's anything we can use\Nhere, we'll find it.'
+Dialogue: 0,0:09:10.68,0:09:13.51,Default,,0,0,0,,So what the heck are we\Nlooking for again?
+Dialogue: 0,0:09:13.51,0:09:17.38,Default,,0,0,0,,- Photonic stabilizer.\N- What's it look like?
+Dialogue: 0,0:09:17.38,0:09:19.45,Default,,0,0,0,,I don't know.\NYou're the expert.
+Dialogue: 0,0:09:21.75,0:09:23.65,Default,,0,0,0,,Photonic stabilizer?
+Dialogue: 0,0:09:23.65,0:09:25.38,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:28.71,0:09:32.38,Default,,0,0,0,,- Photonic stabilizer?\N- Photonic stabilizer.
+Dialogue: 0,0:09:37.05,0:09:39.88,Default,,0,0,0,,Now, let's find me a robot.
+Dialogue: 0,0:09:42.98,0:09:44.81,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:09:47.11,0:09:50.38,Default,,0,0,0,,- Was that you?\N- I don't think so.
+Dialogue: 0,0:09:54.48,0:09:56.28,Default,,0,0,0,,[both screaming]
+Dialogue: 0,0:10:10.21,0:10:13.08,Default,,0,0,0,,So how are we going to pay this\Nguy for these parts, anyway?
+Dialogue: 0,0:10:13.08,0:10:14.95,Default,,0,0,0,,I didn't get any cash\Nfrom my mom.
+Dialogue: 0,0:10:14.95,0:10:17.55,Default,,0,0,0,,We can always swap Goat\Nfor the stabilizer.
+Dialogue: 0,0:10:17.55,0:10:18.55,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:18.55,0:10:20.88,Default,,0,0,0,,First, let's stop Megas\Nfrom blowing up
+Dialogue: 0,0:10:20.88,0:10:22.85,Default,,0,0,0,,'and then\Nwe'll worry about that.'
+Dialogue: 0,0:10:28.91,0:10:31.31,Default,,0,0,0,,Man, why'd you guys\Ndrag me out here?
+Dialogue: 0,0:10:31.31,0:10:32.98,Default,,0,0,0,,Like I didn't have better things\Nto do than get killed
+Dialogue: 0,0:10:32.98,0:10:34.85,Default,,0,0,0,,by a horde\Nof zombie robots.
+Dialogue: 0,0:10:34.85,0:10:37.58,Default,,0,0,0,,- Like what?\N- Uh..
+Dialogue: 0,0:10:39.65,0:10:41.32,Default,,0,0,0,,[fly buzzing]
+Dialogue: 0,0:10:42.88,0:10:44.81,Default,,0,0,0,,I'll think of something.
+Dialogue: 0,0:10:44.81,0:10:46.41,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:10:53.38,0:10:54.85,Default,,0,0,0,,Aaah...
+Dialogue: 0,0:10:56.45,0:10:58.15,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:11:00.51,0:11:01.81,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:02.88,0:11:05.28,Default,,0,0,0,,[robots growling]
+Dialogue: 0,0:11:09.58,0:11:11.65,Default,,0,0,0,,Nothing we can use here.
+Dialogue: 0,0:11:11.65,0:11:13.62,Default,,0,0,0,,So, where to now?
+Dialogue: 0,0:11:15.38,0:11:17.28,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:17.28,0:11:19.35,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:11:22.35,0:11:24.05,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:11:24.05,0:11:25.38,Default,,0,0,0,,Sorry about that.
+Dialogue: 0,0:11:25.38,0:11:28.05,Default,,0,0,0,,I meant to bash you open.
+Dialogue: 0,0:11:28.05,0:11:29.85,Default,,0,0,0,,Next one won't miss.
+Dialogue: 0,0:11:42.48,0:11:45.95,Default,,0,0,0,,- That all you got, chump?\N- Coop, watch the temp.
+Dialogue: 0,0:11:45.95,0:11:50.42,Default,,0,0,0,,With your robot's time drive,\NI'll be an unstoppable force
+Dialogue: 0,0:11:50.41,0:11:52.94,Default,,0,0,0,,plundering planets\Nacross the universe.
+Dialogue: 0,0:11:52.95,0:11:54.48,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:11:54.85,0:11:56.48,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:58.78,0:12:02.31,Default,,0,0,0,,And then, I can travel\Nthrough time to do it all again.
+Dialogue: 0,0:12:02.31,0:12:04.81,Default,,0,0,0,,My collection will be\Nlegendary.
+Dialogue: 0,0:12:04.81,0:12:07.78,Default,,0,0,0,,I'll have two of everything!
+Dialogue: 0,0:12:07.78,0:12:09.95,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:09.95,0:12:12.05,Default,,0,0,0,,Our time drive is useless,\NVarsin.
+Dialogue: 0,0:12:12.05,0:12:16.12,Default,,0,0,0,,The control unit is destroyed\Nbeyond repair, thanks to you.
+Dialogue: 0,0:12:16.11,0:12:18.18,Default,,0,0,0,,Hey, I said I was sorry.
+Dialogue: 0,0:12:18.18,0:12:21.75,Default,,0,0,0,,No worries.\NI can fix anything.
+Dialogue: 0,0:12:21.75,0:12:25.08,Default,,0,0,0,,Oh, yeah?\NWell, fix this.
+Dialogue: 0,0:12:25.08,0:12:28.71,Default,,0,0,0,,Coop, don't fight him.\NWe have to keep the core stable.
+Dialogue: 0,0:12:28.71,0:12:30.24,Default,,0,0,0,,Aww!
+Dialogue: 0,0:12:30.88,0:12:32.65,Default,,0,0,0,,[steam whistle blows]
+Dialogue: 0,0:12:33.85,0:12:35.62,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:12:55.08,0:12:56.71,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:58.15,0:13:00.55,Default,,0,0,0,,- Coop, behind us.\N- Alright.
+Dialogue: 0,0:13:12.55,0:13:14.52,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:13:14.51,0:13:16.38,Default,,0,0,0,,[whistle blows]
+Dialogue: 0,0:13:19.55,0:13:21.45,Default,,0,0,0,,Come on, come on!
+Dialogue: 0,0:13:34.01,0:13:36.74,Default,,0,0,0,,Let's find that part\Nand get out of here.
+Dialogue: 0,0:13:36.75,0:13:39.58,Default,,0,0,0,,Coop! We've got company!
+Dialogue: 0,0:13:43.05,0:13:45.38,Default,,0,0,0,,Whoa! What are those?
+Dialogue: 0,0:13:45.38,0:13:48.55,Default,,0,0,0,,Keep going and get Coop.\NI'll try to distract them.
+Dialogue: 0,0:13:51.21,0:13:56.01,Default,,0,0,0,,Yo! Over here! Hey, yo! Yo!
+Dialogue: 0,0:13:56.01,0:13:58.04,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:13:58.05,0:14:01.25,Default,,0,0,0,,Hmm. I'm going to need\Nanother plan.
+Dialogue: 0,0:14:02.55,0:14:07.02,Default,,0,0,0,,Take him down and bring him\Nto the lab for extraction.
+Dialogue: 0,0:14:07.01,0:14:09.44,Default,,0,0,0,,I'll start the systems.
+Dialogue: 0,0:14:09.45,0:14:11.32,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:14:16.58,0:14:18.55,Default,,0,0,0,,- Where's Goat?\N- Dunno.
+Dialogue: 0,0:14:18.55,0:14:20.18,Default,,0,0,0,,Let's get out of here!
+Dialogue: 0,0:14:22.71,0:14:24.14,Default,,0,0,0,,We can't fight them.
+Dialogue: 0,0:14:24.15,0:14:26.52,Default,,0,0,0,,You're not giving me\Na lot of options here.
+Dialogue: 0,0:14:26.51,0:14:28.58,Default,,0,0,0,,We're going to blow up\Nif we fight
+Dialogue: 0,0:14:28.58,0:14:31.21,Default,,0,0,0,,and they're going\Nto paste us if we don't.
+Dialogue: 0,0:14:32.85,0:14:35.82,Default,,0,0,0,,Blow up it is.
+Dialogue: 0,0:14:45.28,0:14:47.35,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:14:47.35,0:14:50.52,Default,,0,0,0,,- How much time we got?\N- We're almost out.
+Dialogue: 0,0:14:50.51,0:14:52.84,Default,,0,0,0,,I'm getting a reading\Non the piece we need.
+Dialogue: 0,0:14:52.85,0:14:54.92,Default,,0,0,0,,It's moving towards us!
+Dialogue: 0,0:14:54.91,0:14:57.51,Default,,0,0,0,,That's good...right?
+Dialogue: 0,0:14:57.51,0:14:59.14,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:15:05.71,0:15:07.38,Default,,0,0,0,,Maybe not.
+Dialogue: 0,0:15:22.38,0:15:27.65,Default,,0,0,0,,Behold my masterpiece,\Nthe Franken!
+Dialogue: 0,0:15:27.65,0:15:30.65,Default,,0,0,0,,Oh, please. I've seen better\Nthings come out
+Dialogue: 0,0:15:30.65,0:15:32.45,Default,,0,0,0,,of a high school shop class.
+Dialogue: 0,0:15:35.58,0:15:38.85,Default,,0,0,0,,Coop! That thing has\Na stabilizer we can use.
+Dialogue: 0,0:15:38.85,0:15:43.58,Default,,0,0,0,,Now, surrender the time drive\Nor I'll crush you!
+Dialogue: 0,0:15:43.58,0:15:45.58,Default,,0,0,0,,No deal, junkenstein!
+Dialogue: 0,0:15:46.55,0:15:49.48,Default,,0,0,0,,Hey, hold on.\NHe doesn't speak for me.
+Dialogue: 0,0:15:49.48,0:15:51.05,Default,,0,0,0,,No matter.
+Dialogue: 0,0:15:51.05,0:15:53.32,Default,,0,0,0,,I was going to crush you anyway.
+Dialogue: 0,0:16:14.85,0:16:16.65,Default,,0,0,0,,[yells]
+Dialogue: 0,0:16:19.88,0:16:22.05,Default,,0,0,0,,[Varsin chuckling]
+Dialogue: 0,0:16:22.05,0:16:27.62,Default,,0,0,0,,Now, let's get\Nthe time drive out of you.
+Dialogue: 0,0:16:41.38,0:16:44.91,Default,,0,0,0,,Now, then, just going to have\Na look inside
+Dialogue: 0,0:16:44.91,0:16:46.88,Default,,0,0,0,,and see what I can find.
+Dialogue: 0,0:17:01.51,0:17:03.34,Default,,0,0,0,,(all)\NNo!
+Dialogue: 0,0:17:03.98,0:17:07.11,Default,,0,0,0,,Yo! Lug nuts!
+Dialogue: 0,0:17:08.61,0:17:10.94,Default,,0,0,0,,You think you're the only one\Nwho knows how to work
+Dialogue: 0,0:17:10.95,0:17:12.28,Default,,0,0,0,,a junk pile?
+Dialogue: 0,0:17:12.28,0:17:16.28,Default,,0,0,0,,Well, check out\Nthe firepower of...Darlene!
+Dialogue: 0,0:17:18.75,0:17:20.48,Default,,0,0,0,,- Goat!\N- Goat?
+Dialogue: 0,0:17:25.05,0:17:26.88,Default,,0,0,0,,Whoooa!
+Dialogue: 0,0:17:36.31,0:17:38.88,Default,,0,0,0,,Ha! Very impressive.
+Dialogue: 0,0:17:40.25,0:17:42.65,Default,,0,0,0,,Maybe you'll like\Nthis better, then.
+Dialogue: 0,0:17:47.71,0:17:50.14,Default,,0,0,0,,[yells]
+Dialogue: 0,0:18:05.31,0:18:08.18,Default,,0,0,0,,Coop, that was\Nthe only stabilizer here.
+Dialogue: 0,0:18:08.18,0:18:10.88,Default,,0,0,0,,Probably the only one anywhere.
+Dialogue: 0,0:18:10.88,0:18:13.68,Default,,0,0,0,,[growls]\NGive me that time drive.
+Dialogue: 0,0:18:14.65,0:18:16.22,Default,,0,0,0,,Duck!
+Dialogue: 0,0:18:19.95,0:18:22.35,Default,,0,0,0,,- 'I said duck.'\N- Duck?
+Dialogue: 0,0:18:22.35,0:18:25.58,Default,,0,0,0,,- Core temp has peaked.\N- Hold on a second.
+Dialogue: 0,0:18:25.58,0:18:28.48,Default,,0,0,0,,- What are you doing?\N- Trust me.
+Dialogue: 0,0:18:31.78,0:18:33.45,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:18:39.88,0:18:42.81,Default,,0,0,0,,What? How? We..
+Dialogue: 0,0:18:43.68,0:18:45.38,Default,,0,0,0,,We're all set.
+Dialogue: 0,0:18:46.88,0:18:48.88,Default,,0,0,0,,Uh-huh, great.\NLet's just get out of here.
+Dialogue: 0,0:18:48.88,0:18:53.45,Default,,0,0,0,,No way. This guy sicced\Na giant worm thingy on me
+Dialogue: 0,0:18:53.45,0:18:55.78,Default,,0,0,0,,chased my pals around\Nwith zombie robots
+Dialogue: 0,0:18:55.78,0:18:59.75,Default,,0,0,0,,and made me break a perfectly\Ngood photonic stabilizer.
+Dialogue: 0,0:18:59.75,0:19:04.42,Default,,0,0,0,,I'm putting you in a hurt locker\Nand slamming the door, junk man!
+Dialogue: 0,0:19:05.08,0:19:07.25,Default,,0,0,0,,[uobeat music]
+Dialogue: 0,0:19:13.85,0:19:17.38,Default,,0,0,0,,And that's how\Nwe fix things in Jersey.
+Dialogue: 0,0:19:17.38,0:19:19.75,Default,,0,0,0,,So, uh, if we have his\Nstabilizer
+Dialogue: 0,0:19:19.75,0:19:21.68,Default,,0,0,0,,what's stabilizing that thing?
+Dialogue: 0,0:19:34.31,0:19:37.71,Default,,0,0,0,,Oh. Good point.\NUh, where's Goat?
+Dialogue: 0,0:19:39.81,0:19:42.14,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:42.15,0:19:46.52,Default,,0,0,0,,Whoa! Wait.\NWhat about...Darlene?
+Dialogue: 0,0:19:48.21,0:19:49.64,Default,,0,0,0,,We're not out of range yet.
+Dialogue: 0,0:19:49.65,0:19:51.55,Default,,0,0,0,,We're not going\Nto make it, are we?
+Dialogue: 0,0:19:51.55,0:19:53.78,Default,,0,0,0,,Got it. I got it.
+Dialogue: 0,0:20:04.05,0:20:06.42,Default,,0,0,0,,[coughs]\NI can fix this.
+Dialogue: 0,0:20:08.85,0:20:10.65,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:20:18.08,0:20:19.58,Default,,0,0,0,,Goodbye, Darlene.
+Dialogue: 0,0:20:19.58,0:20:22.41,Default,,0,0,0,,[sobbing]\NYou're in a happier place now.
+Dialogue: 0,0:20:22.41,0:20:25.94,Default,,0,0,0,,I don't understand.\NHow did you fix the stabilizer?
+Dialogue: 0,0:20:25.95,0:20:28.42,Default,,0,0,0,,Hey, when in doubt, duck it.
+Dialogue: 0,0:20:28.41,0:20:30.24,Default,,0,0,0,,[quack]
+Dialogue: 0,0:20:33.25,0:20:37.78,Default,,0,0,0,,And you said\Nit couldn't be fixed. Huh? Huh?
+Dialogue: 0,0:20:37.78,0:20:41.38,Default,,0,0,0,,Primitive,\Nbut amazing technology.
+Dialogue: 0,0:20:41.38,0:20:43.71,Default,,0,0,0,,Man, I don't want\Nmy own robot.
+Dialogue: 0,0:20:43.71,0:20:45.34,Default,,0,0,0,,They're too much like chicks.
+Dialogue: 0,0:20:45.35,0:20:46.62,Default,,0,0,0,,You can't control them
+Dialogue: 0,0:20:46.61,0:20:49.21,Default,,0,0,0,,and they're too unstable\Nand high-maintenance.
+Dialogue: 0,0:20:49.21,0:20:52.08,Default,,0,0,0,,So, uh, got\Nany plans tonight?
+Dialogue: 0,0:20:54.55,0:20:56.98,Default,,0,0,0,,Hey, Goat,\Nyou comfortable back there?
+Dialogue: 0,0:20:56.98,0:20:58.95,Default,,0,0,0,,[muffled]
+Dialogue: 0,0:20:58.95,0:21:01.25,Default,,0,0,0,,When in doubt, duck it.
+Dialogue: 0,0:21:01.25,0:21:02.55,Default,,0,0,0,,Nice.
+Dialogue: 0,0:21:02.55,0:21:04.55,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:21:06.81,0:21:08.81,Default,,0,0,0,,[theme music]
